@@ -1,0 +1,25 @@
+apiVersion: v1
+entries:
+  auth-callout:
+    - apiVersion: v2
+      appVersion: 0.0.2
+      created: "2025-08-01T12:01:36.336903-07:00"
+      description: A Helm chart for A NATS Demo Auth Callout Service
+      digest: 25f5cb298834d369723a553954b768502950ffb746934177e0573e943274ad57
+      home: https://github.com/synadia-labs/jw4-auth-callout-service
+      keywords:
+        - nats
+        - auth
+        - callout
+        - jwt
+      maintainers:
+        - email: jweldon@synadia.com
+          name: John Weldon
+      name: auth-callout
+      sources:
+        - https://github.com/synadia-labs/jw4-auth-callout-service
+      type: application
+      urls:
+        - auth-callout/auth-callout-0.1.1.tgz
+      version: 0.1.1
+generated: "2025-08-01T12:01:36.335372-07:00"
